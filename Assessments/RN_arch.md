@@ -493,3 +493,118 @@ Answer: TurboModules.
 **Current checkpoint:** React Native Architecture and New Architecture fundamentals completed. Resume with **Lesson 1 – JavaScript Thread**.
 
 **Learning rule:** Learn one concept, understand the flow, use a practical React Native example, answer a knowledge-check question, and move forward only after understanding.
+
+
+---------------------------------------------------------
+
+Got it now. You mean: **If you hypothetically use Jenkins, Docker, Kubernetes, SonarQube and Checkmarx in the AFMC Mess project, how exactly should you explain the workflow and your role?**
+
+Let's prepare that explanation from a practical perspective, including what happens at each stage.
+
+## **1. Suppose AFMC uses an enterprise CI/CD pipeline**
+
+Imagine your team has configured this workflow:
+
+**1. Developer**
+
+Develops React Native app and Node.js backend
+
+**2. Git / GitHub**
+
+Pushes feature branch and creates Pull Request
+
+**3. Jenkins**
+
+Triggers the CI pipeline
+
+**4. Jest**
+
+Unit tests
+
+**5. SonarQube**
+
+Code quality
+
+**6. Checkmarx**
+
+Security scanning
+
+**7. Gradle / EAS**
+
+Android build
+
+**8. Docker**
+
+Builds backend container image
+
+**9. Kubernetes**
+
+Deploys and manages backend containers
+
+**10. Release**
+
+Mobile app distribution and backend release
+
+This is an illustrative enterprise workflow. Actual stage ordering and deployment gates depend on the team's pipeline configuration.
+
+## **2. How to explain each tool using AFMC examples**
+
+| Tool       | What you would do in AFMC                                                     |
+| ---------- | ----------------------------------------------------------------------------- |
+| Git        | Maintain separate branches for inventory, orders and user management features |
+| Jenkins    | Automate testing, scanning, building and deployment                           |
+| Jest       | Test stock calculation, validation and API-related logic                      |
+| SonarQube  | Check code quality and identify duplicated code or bugs                       |
+| Checkmarx  | Scan source code for security vulnerabilities                                 |
+| Docker     | Package the Node.js + Express backend                                         |
+| Kubernetes | Run and scale backend containers                                              |
+| Gradle     | Generate Android release builds                                               |
+| Maven      | Build Java-based supporting services, if present                              |
+| Groovy     | Write Jenkins pipeline scripts                                                |
+
+## **3. Example: What happens when you update inventory functionality?**
+
+Suppose you develop a new inventory feature.
+
+1. You create `feature/inventory-management` in Git.
+2. You implement the React Native screen and backend API.
+3. You push the code to GitHub.
+4. Jenkins starts the configured pipeline.
+5. Jest executes automated tests.
+6. SonarQube analyses code quality.
+7. Checkmarx scans for security vulnerabilities.
+8. Gradle or EAS generates the mobile build.
+9. Docker creates a backend image.
+10. Kubernetes deploys the updated backend service.
+
+If a quality gate or test fails, the pipeline can stop before release.
+
+## **4. How to explain this in a technical discussion**
+
+In my AFMC Mess application, I worked on the React Native frontend and Node.js backend, including deployment and server configuration.
+
+If we implement an automated CI/CD workflow for this application, I would use Git for version control and branching. Jenkins would automate the pipeline stages, including dependency installation, Jest unit testing, code quality analysis through SonarQube and security scanning through Checkmarx.
+
+For the backend, Docker would package the Node.js application and its dependencies into an image, while Kubernetes could manage container deployment and scaling.
+
+For the Android application, Gradle or Expo EAS Build could generate the release APK/AAB. After successful validation, the artifacts would move through the appropriate testing and production release process.
+
+Notice the wording: it explains how you would use these technologies, rather than falsely claiming you already implemented them.
+
+## **5. Let's practise one tool at a time**
+
+We'll cover each tool with:
+
+- Practical purpose
+- AFMC example
+- Architecture/workflow
+- Configuration or sample code
+- Possible technical follow-up questions
+
+**Let's start with Jenkins.**
+
+Suppose someone asks:
+
+"You are developing the AFMC Mess application. How would Jenkins help automate your application deployment?"
+
+Would you like to first understand a real Jenkins pipeline with a `Jenkinsfile`, including its Build, Test, Scan and Deploy stages?

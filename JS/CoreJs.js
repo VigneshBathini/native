@@ -562,11 +562,11 @@ SAME REFERENCE
 */
 
 
-console.log(person === shallow);
+console.log(person === shallow); // here outer object both different
 // false -> regarding refernce
 
 console.log(person.address === shallow.address);
-// true
+// true // here inner object is same reference
 
 
 // ============================================================
@@ -673,6 +673,11 @@ const usersWithCity = users.map(user => ({
 
 }));
 
+
+const test = users.map(user=>({
+    ...user,
+    gender:'Male'
+}))
 
 // ------------------------------------------------------------
 // Update ONE object
@@ -1192,7 +1197,7 @@ Inner arrays -> same references
 // ============================================================
 
 const mapNumbers = [1, 2, 3];
-
+//wrong
 const mapResult = mapNumbers.map(num => {
 
     num * 2;
