@@ -727,3 +727,272 @@ findByText()   // Waits for element asynchronously
 **My recommendation:** Finish testing today, but don't spend too much time on Jest. For the NPCI React Native role, prioritize React Native performance, native integrations, security, debugging and architecture.
 
 We'll continue one question at a time, and I'll keep topics marked as Practised until you demonstrate consistent understanding.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------
+
+I've looked across our overall React Native preparation in this project, including the earlier JavaScript, React, Expo, Firebase, architecture and recent ShopEase sessions.
+
+My assessment: **you have covered a good amount of theory. Now we should shift more towards coding practice and implementation.** We should not restart topics you've already learned.
+
+# **1. Overall learning progress**
+
+Here's how I would classify your progress.
+
+**Core JavaScript**
+
+Good foundation
+
+Covered:
+
+- `var`, `let`, `const`, scope, hoisting and closures
+- Arrays and objects, `map`, `filter`, `find`, `reduce`
+- Promises, async/await, error handling
+- Event loop, microtasks and macrotasks
+- `Promise.all`, `Promise.allSettled`
+- Prototype and inheritance
+
+Needs more practice:
+
+- Coding problems without array methods
+- Tricky Promise output questions
+- Closures and prototype-based coding
+
+**React.js**
+
+Good foundation
+
+Covered:
+
+- Components, props and state
+- Hooks: `useState`, `useEffect`, `useMemo`, `useCallback`, `useRef`
+- `React.memo`
+- `useEffect` vs `useLayoutEffect`
+- Context API and Redux concepts
+
+Needs more practice:
+
+- Writing hooks-based components independently
+- Understanding re-render scenarios
+- Practical coding exercises
+
+**React Native**
+
+Good conceptual coverage
+
+Covered:
+
+- Core components and styling
+- FlatList and ScrollView
+- FlatList optimization
+- Navigation and deep linking
+- App lifecycle
+- API integration and pagination
+- Pull-to-refresh
+- Reanimated
+- Error handling and request cancellation
+
+Needs more practice:
+
+- Building screens independently
+- Handling real-world UI scenarios
+- Performance debugging
+
+**State Management**
+
+Practise more
+
+Covered:
+
+- Context API
+- Redux Toolkit concepts
+- Zustand fundamentals
+- Zustand `create`, `set`, selectors and `persist`
+- Cart and favourites logic
+
+Needs more practice:
+
+- Writing Zustand stores without notes
+- Complex state updates
+- AsyncStorage persistence implementation
+
+**TypeScript**
+
+Needs practice
+
+Covered:
+
+- Interfaces
+- Basic types
+- Type errors
+
+Needs more practice:
+
+- Interfaces vs types
+- Union and optional types
+- Props and API response typing
+- Generics
+- Typing hooks and Zustand stores
+
+**React Native Architecture**
+
+Concepts covered
+
+Covered:
+
+- Old Bridge architecture
+- JSI
+- Fabric
+- TurboModules
+- Codegen
+- Bridgeless architecture
+- JS, UI and Shadow threads
+
+Needs more practice:
+
+- Explaining the architecture with a practical flow
+- Performance and thread-related scenarios
+
+**Firebase and Backend Integration**
+
+Practical exposure
+
+Covered:
+
+- FCM token generation and backend registration
+- Notification workflow
+- Google Sign-In
+- Node.js and Express integration
+- Crashlytics and Analytics learning
+
+Further learning:
+
+- Verify Crashlytics reporting
+- Firestore
+- Remote Config
+- Firebase App Check and Performance Monitoring
+
+**Testing and Deployment**
+
+Needs more practice
+
+Covered:
+
+- Jest basics
+- EAS Build
+- EAS Submit
+- EAS Update
+- Android and iOS release workflows
+
+Needs more practice:
+
+- Component and hook testing
+- API mocking
+- Android/iOS debugging
+- Signing and provisioning
+- Production release troubleshooting
+
+# **2. What we have recently completed in ShopEase**
+
+We covered these additional concepts:
+
+- Expo Router dynamic routing
+- React Query pagination
+- Axios interceptors and error handling
+- Zustand cart and favourites
+- Search, filtering, sorting and debouncing
+- Product image carousel
+- Skeleton loading
+- Quantity and stock validation
+- Optimistic updates
+- Reanimated
+- AppState and `useFocusEffect`
+- SecureStore
+- AbortController
+- Environment variables
+- Crashlytics
+- Promise handling and performance optimization
+
+These are already part of your revision. We don't need to teach them again from scratch.
+
+# **3. My recommendation: Move to coding practice**
+
+I recommend this sequence rather than starting another long theory session.
+
+## **Next learning roadmap**
+
+1. **JavaScript coding practice**
+   - Arrays without built-in methods
+   - Strings and objects
+   - Closures and functions
+   - Promise output questions
+   - Event loop problems
+2. **React coding practice**
+   - Counter and form components
+   - Search with debounce
+   - Custom hooks
+   - Re-render scenarios
+   - API integration
+3. **React Native coding practice**
+   - Product listing with FlatList
+   - API fetching and pagination
+   - Search and filtering
+   - Pull-to-refresh
+   - Loading and error states
+4. **State management coding**
+   - Zustand counter
+   - Cart store
+   - Quantity and stock validation
+   - Favourites
+   - Persist with AsyncStorage
+5. **TypeScript practical learning**
+   - Type API responses
+   - Component props
+   - Interfaces and generics
+   - Type Zustand stores
+6. **Advanced React Native**
+   - Performance debugging
+   - Native modules
+   - Android/iOS debugging
+   - Testing and deployment
+
+# **4. How we'll practise**
+
+We'll follow your preferred learning pattern:
+
+**Learn → Tiny example → Your attempt → Code review → Tricky check → Move forward.**
+
+I won't immediately give you the solution. You'll attempt the code first, I'll review it, explain mistakes and gradually increase the difficulty.
+
+## **Let's start with JavaScript coding**
+
+I recommend beginning with array problems without using built-in methods. This will strengthen your fundamentals before we move into React and React Native coding.
+
+**First exercise:**
+
+Given this array, find the second-largest number without using `sort()`, `Math.max()` or other array methods.
+
+```
+const numbers = [10, 5, 20, 8, 15];
+```
+
+Expected output:
+
+```
+15
+```
+
+Try writing the code yourself. We'll review it together.

@@ -353,3 +353,18 @@ Promise.any()
 
 EVENT LOOP
 → Promise callbacks use Microtask Queue
+
+
+Promise.reject(50)
+  .then(() => {
+    console.log("A");
+  })
+  .then(() => {
+    console.log("B");
+  })
+  .catch((error) => {
+    console.log(error);
+  })
+  .then(() => {
+    console.log("C");
+  });

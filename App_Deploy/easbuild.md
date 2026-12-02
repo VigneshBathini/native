@@ -1,3 +1,18 @@
+Basic workflow:
+
+App Deployment – Expo EAS
+Three important commands:
+Command	Purpose
+eas build	Builds the application
+eas submit	Uploads the build to the store
+eas update	Publishes supported over-the-air JavaScript updates
+
+Build profiles:
+- Development – development build for testing.
+- Preview – internal testing build.
+- Production – release build.
+s
+
 EAS (Expo Application Services) : Expo's cloud platform for building, signing, and deploying React Native applications.
 
 Build: The process of converting your React Native project into an installable application.

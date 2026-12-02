@@ -1,5 +1,18 @@
 # Firebase
 
+# Basic workflow
+
+FCM – Firebase Cloud Messaging
+FCM is used to send push notifications to mobile devices.
+
+Workflow:
+1. App requests notification permission.
+2. Firebase generates an FCM device token.
+3. App sends the token to the backend.
+4. Backend stores the token.
+5. Backend sends a notification through Firebase Admin SDK.
+6. FCM delivers the notification to the device.
+
 ## Create Firebase Project
 
 Create Firebase project

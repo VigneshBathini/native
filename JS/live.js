@@ -951,3 +951,43 @@ console.log(currentUser.getName());
 // name is private.
 // getName and setName access it
 // through closure.
+
+
+
+// -----------------------------
+
+// Dec 1
+
+const arr = [1, 2, 3, [4, 5, 6]];
+const results = [];
+
+for (let i = 0; i < arr.length; i++) {
+  if (!Array.isArray(arr[i])) {
+    results[results.length] = arr[i];
+  } else {
+    for (let j = 0; j < arr[i].length; j++) {
+      results[results.length] = arr[i][j];
+    }
+  }
+}
+
+console.log(results);
+
+// for nested arrays
+
+function flatten(arr, result) {
+  for (let i = 0; i < arr.length; i++) {
+    if (Array.isArray(arr[i])) {
+      flatten(arr[i], result);
+    } else {
+      result[result.length] = arr[i];
+    }
+  }
+}
+
+const arr21 = [1, [2, [3, 4]], 5];
+const result21 = [];
+
+flatten(arr21, result21);
+
+console.log(result21);
